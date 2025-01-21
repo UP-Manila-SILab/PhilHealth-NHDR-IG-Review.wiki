@@ -5,3 +5,4 @@
 * https://github.com/FHIR/sample-ig
 * https://github.com/HL7/ig-template-base
 * https://github.com/FHIR/sushi
+* https://github.com/FHIR/vscode-fsh
