@@ -1,0 +1,2 @@
+* https://www.devdays.com/wp-content/uploads/2020/12/qplgv_201119_JoseCostaTeixeira_ImplementationGuideLetsBuild.pdf
+* https://[fshschool.github.io/courses/fsh-seminar/04-deep-dive-with-fsh.html](https://fshschool.github.io/courses/fsh-seminar/04-deep-dive-with-fsh.html)
