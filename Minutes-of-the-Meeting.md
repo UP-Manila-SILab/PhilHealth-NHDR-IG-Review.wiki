@@ -9,5 +9,5 @@
 
 ***
 
-# **FHIR IG Advisory Group Meetings (Steering Committee):**
+# **FHIR IG Advisory Group Meetings:**
 ## 1. [February 4, 2025](https://drive.google.com/file/d/1vwcuAFHwu3TqlIpBS-9KUzSJvzHMOwaz/view?usp=drive_link)
